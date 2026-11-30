@@ -6,6 +6,20 @@ import random
 class player():
     """The logic for the player character. Should be able to move using the keys WASD."""
     #Use if/then statements for the player movement. e.g "if (key pressed) -> move player pos."
+    starting_position = (0 , 0)
+    
+    def movement(keys, speed):
+        speed = 10
+        keys = pygame.key.get_pressed()
+        if keys[pygame.K_w]:
+            y -= speed
+        if keys[pygame.K_s]:
+            y += speed
+        #CHECK COORDINATES FOR A AND D
+        if keys[pygame.K_a]:
+            x -= speed
+        if keys[pygame.K_d]:
+            x += speed
 
 class barrier():
     """Logic for the maze setup itself. Bars player from moving in a certain direction."""
