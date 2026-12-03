@@ -32,13 +32,17 @@ class goal():
 
 
 def main():
+
     #INITIALIZE GAME
     pygame.init()
     pygame.display.set_caption ("MAZE GAME")
     screen = pygame.display.set_mode(Point = (500,500))
     clock = pygame.time.Clock()
     running = True
-
+    black= (0, 0, 0)
+    white= (255, 255, 255)
+    blue= (0, 255, 0)
+    player1 = pygame.draw.rect(screen, blue, player)
     #SHUTDOWN/GAME LOGIC
     while running:
         for event in pygame.event.get():
