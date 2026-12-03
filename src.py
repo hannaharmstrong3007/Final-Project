@@ -41,7 +41,8 @@ def main():
     running = True
     black= (0, 0, 0)
     white= (255, 255, 255)
-    blue= (0, 255, 0)
+    blue= (0, 0, 255)
+    green= (0, 255, 0)
     player1 = pygame.draw.rect(screen, blue, player)
     #SHUTDOWN/GAME LOGIC
     while running:
