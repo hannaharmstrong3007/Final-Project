@@ -24,6 +24,15 @@ class player():
 
 class barrier():
     """Logic for the maze setup itself. Bars player from moving in a certain direction."""
+    tile_size = 40
+    maze_layout = [
+        "111111111111111111"
+        "1111111111111111111"
+        "1111111111111111111"
+        "1111111111111111111"
+        "1111111111111111111"
+        "1111111111111111111"
+        "1111111111111111111"]
 
 class goal():
     """Goal for the character. Ends the game."""
@@ -39,6 +48,7 @@ def main():
     screen = pygame.display.set_mode(Point = (500,500))
     clock = pygame.time.Clock()
     running = True
+    #COLORS
     black= (0, 0, 0)
     white= (255, 255, 255)
     blue= (0, 0, 255)
