@@ -22,7 +22,7 @@ class player():
         elif keys[pygame.K_d]:
             x += speed
 
-class barrier():
+class maze():
     """Logic for the maze setup itself. Bars player from moving in a certain direction."""
     tile_size = 40
     maze_layout = [
@@ -34,8 +34,11 @@ class barrier():
         "1111111111111111111"
         "1111111111111111111"]
 
-class goal():
-    """Goal for the character. Ends the game."""
+    def goal():
+        green = (0,255,0)
+
+
+
     
 
 
