@@ -25,17 +25,24 @@ class player():
 class maze():
     """Logic for the maze setup itself. Bars player from moving in a certain direction."""
     tile_size = 40
+    tile = 1
+    goal = 2
     maze_layout = [
-        "111111111111111111"
         "1111111111111111111"
-        "1111111111111111111"
-        "1111111111111111111"
-        "1111111111111111111"
-        "1111111111111111111"
+        "1001000011001111111"
+        "1101010000000000011"
+        "1000010111111011011"
+        "1111110100000001011"
+        "1000000111111011021"
         "1111111111111111111"]
 
     def goal():
         green = (0,255,0)
+        goal = pygame.draw.rect(Surface, green, 40, 40)
+        if player.collidirect(goal):
+            won = True
+
+        
 
 
 
@@ -51,6 +58,9 @@ def main():
     screen = pygame.display.set_mode(Point = (500,500))
     clock = pygame.time.Clock()
     running = True
+    won = False
+    if won:
+        pygame.QUIT
     #COLORS
     black= (0, 0, 0)
     white= (255, 255, 255)
